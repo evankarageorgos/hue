@@ -1,63 +1,62 @@
-/*
-*
-* Credits:
-* Based on the original PNG/Sketch gradients by Vladimir Kudinov
-* https://www.behance.net/gallery/30067997/Hue-Free-Promo-Backdrops-and-Gradients
-*
-* CSS Prototype using CSS3 background-blend modes by More than Themes
-* http://www.morethanthemes.com
-*
-* Version - 1.0.0
-* Licensed under the MIT license - http://opensource.org/licenses/MIT
-*
-*/
+/*!
+ * Hue CSS v1.1.0 - 49 photorealistic CSS gradients
+ * https://github.com/evankarageorgos/hue
+ *
+ * Based on the original PNG/Sketch gradients by Vladimir Kudinov
+ * https://www.behance.net/gallery/30067997/Hue-Free-Promo-Backdrops-and-Gradients
+ *
+ * CSS prototype using CSS background-blend-mode by More than Themes
+ * http://www.morethanthemes.com
+ *
+ * Licensed under the MIT license - https://opensource.org/licenses/MIT
+ */
 
-@import 'partials/_thebridge';
-@import 'partials/_deepfocus';
-@import 'partials/_bluehour';
-@import 'partials/_darkamber';
-@import 'partials/_prelude';
-@import 'partials/_saltandpepper';
-@import 'partials/_cashemere';
-@import 'partials/_wolverine';
-@import 'partials/_fullmoon';
-@import 'partials/_flamingo';
-@import 'partials/_earlymorning';
-@import 'partials/_nearlight';
-@import 'partials/_mirror';
-@import 'partials/_dementor';
-@import 'partials/_undertheearth';
-@import 'partials/_backtoalaska';
-@import 'partials/_flash';
-@import 'partials/_unicorn';
-@import 'partials/_tribute';
-@import 'partials/_twinpeaks';
-@import 'partials/_youngForest';
-@import 'partials/_air';
-@import 'partials/_tranquility';
-@import 'partials/_silverlake';
-@import 'partials/_amnesia';
-@import 'partials/_silverstone';
-@import 'partials/_greyconnection';
-@import 'partials/_theCapsule';
-@import 'partials/_hiddengems';
-@import 'partials/_nightsmoothie';
-@import 'partials/_goldenLeaf';
-@import 'partials/_floatingdream';
-@import 'partials/_escape';
-@import 'partials/_icarus';
-@import 'partials/_flashlight';
-@import 'partials/_milkyWay';
-@import 'partials/_circular';
-@import 'partials/_autumn';
-@import 'partials/_northkingdom';
-@import 'partials/_jupiter';
-@import 'partials/_whitenoise';
-@import 'partials/_silversurfer';
-@import 'partials/_blacksands';
-@import 'partials/_greyhound';
-@import 'partials/_returntoair';
-@import 'partials/_graphite';
-@import 'partials/_cosmos';
-@import 'partials/_ice';
-@import 'partials/_comet';
+@use 'partials/thebridge';
+@use 'partials/deepfocus';
+@use 'partials/bluehour';
+@use 'partials/darkamber';
+@use 'partials/prelude';
+@use 'partials/saltandpepper';
+@use 'partials/cashemere';
+@use 'partials/wolverine';
+@use 'partials/fullmoon';
+@use 'partials/flamingo';
+@use 'partials/earlymorning';
+@use 'partials/nearlight';
+@use 'partials/mirror';
+@use 'partials/dementor';
+@use 'partials/undertheearth';
+@use 'partials/backtoalaska';
+@use 'partials/flash';
+@use 'partials/unicorn';
+@use 'partials/tribute';
+@use 'partials/twinpeaks';
+@use 'partials/youngforest';
+@use 'partials/air';
+@use 'partials/tranquility';
+@use 'partials/silverlake';
+@use 'partials/amnesia';
+@use 'partials/silverstone';
+@use 'partials/greyconnection';
+@use 'partials/thecapsule';
+@use 'partials/hiddengems';
+@use 'partials/nightsmoothie';
+@use 'partials/goldenleaf';
+@use 'partials/floatingdream';
+@use 'partials/escape';
+@use 'partials/icarus';
+@use 'partials/flashlight';
+@use 'partials/milkyway';
+@use 'partials/circular';
+@use 'partials/autumn';
+@use 'partials/northkingdom';
+@use 'partials/jupiter';
+@use 'partials/whitenoise';
+@use 'partials/silversurfer';
+@use 'partials/blacksands';
+@use 'partials/greyhound';
+@use 'partials/returntoair';
+@use 'partials/graphite';
+@use 'partials/cosmos';
+@use 'partials/ice';
+@use 'partials/comet';

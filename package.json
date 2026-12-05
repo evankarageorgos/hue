@@ -1,0 +1,28 @@
+{
+  "name": "hue-css",
+  "version": "1.1.0",
+  "description": "A pack of 49 photorealistic CSS gradients to use as content backdrops.",
+  "style": "hue.css",
+  "sass": "hue.scss",
+  "files": [
+    "hue.css",
+    "hue.min.css",
+    "hue.scss",
+    "partials/"
+  ],
+  "scripts": {
+    "build": "npm run build:css && npm run build:min",
+    "build:css": "sass --no-source-map --style=expanded hue.scss hue.css",
+    "build:min": "sass --no-source-map --style=compressed hue.scss hue.min.css",
+    "watch": "sass --no-source-map --watch hue.scss hue.css"
+  },
+  "keywords": ["css", "gradients", "backgrounds", "backdrops", "blend-mode", "scss"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/evankarageorgos/hue.git"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "sass": "^1.83.0"
+  }
+}

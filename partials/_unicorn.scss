@@ -1,8 +1,4 @@
-/* 18-Unicorn: */
-
+/* 18. Unicorn */
 .unicorn {
-    background: 
-        linear-gradient(to bottom, #E1E6EC 0%, #F0F4F7 100%), 
-        linear-gradient(to bottom, #E1E6EC 0%, #F0F4F7 100%);
-    background-blend-mode: normal,color-burn;
+  background-image: linear-gradient(to bottom, #E1E6EC 0%, #F0F4F7 100%);
 }
