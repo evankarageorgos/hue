@@ -1,8 +1,7 @@
-/* 6-Salt and Pepper: */
-
+/* 6. Salt and Pepper */
 .saltAndPepper {
-    background:  
-        linear-gradient(-180deg, rgba(255, 255, 255, 0.50) 2%, rgba(0, 0, 0, 0.50) 100%),
-        radial-gradient(51% 97%, #E8E8E8 7%, #CCCCCC 97%);
-    background-blend-mode: multiply;
+  background-image:
+    linear-gradient(to bottom, rgba(255,255,255,0.5) 2%, rgba(0,0,0,0.5) 100%),
+    radial-gradient(51% 97%, #E8E8E8 7%, #CCCCCC 97%);
+  background-blend-mode: multiply;
 }

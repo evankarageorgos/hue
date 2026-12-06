@@ -1,7 +1,7 @@
-/* 11-Early Morning: */
+/* 11. Early Morning */
 .earlyMorning {
-  background: 
-      linear-gradient(-180deg, #BCC5CE 0%, #929EAD 98%),
-      radial-gradient(at top left, rgba(255,255,255,0.30) 0%, rgba(0,0,0,0.30) 100%);
+  background-image:
+    linear-gradient(to bottom, #BCC5CE 0%, #929EAD 98%),
+    radial-gradient(at top left, rgba(255,255,255,0.3) 0%, rgba(0,0,0,0.3) 100%);
   background-blend-mode: screen;
 }
