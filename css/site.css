@@ -1,0 +1,322 @@
+/* ==== Base ==== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: #333;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  color: #fff;
+  font: 400 1.125rem/1.6 'Source Sans 3', 'Source Sans Pro', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  text-align: center;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2 {
+  margin: 0 0 0.5em;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+a {
+  color: #bed4e0;
+  text-decoration: underline dotted 1px;
+  text-underline-offset: 0.2em;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: #8eb4c7;
+  text-decoration-color: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid #8eb4c7;
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+button,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+/* ==== Nav ==== */
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding: 0.75rem clamp(1rem, 4vw, 2rem);
+  background: rgba(0, 0, 0, 0.8);
+  font-size: 1rem;
+}
+
+.nav a {
+  color: rgba(255, 255, 255, 0.65);
+  text-decoration: none;
+}
+
+.nav a:hover,
+.nav a[aria-current='page'] {
+  color: #fff;
+}
+
+.nav__brand {
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* ==== Full screen page ==== */
+
+.stage {
+  display: grid;
+  place-items: center;
+  min-height: calc(100vh - 3rem);
+  min-height: calc(100dvh - 3rem);
+  padding: clamp(1.5rem, 5vw, 4rem) 1rem;
+}
+
+.card {
+  width: min(100%, 44rem);
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  background: rgba(29, 29, 29, 0.8);
+  box-shadow: 0 0 125px rgba(0, 0, 0, 0.25);
+}
+
+.card h1 {
+  font-size: clamp(3rem, 10vw, 4.5rem);
+  letter-spacing: 0.08em;
+}
+
+.card h2 {
+  margin-top: 1.5em;
+  font-size: 1.25rem;
+}
+
+.card p {
+  max-width: 34rem;
+  margin-inline: auto;
+  font-size: 1.15rem;
+  font-weight: 300;
+}
+
+.picker {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.picker select,
+.btn {
+  min-height: 2.5rem;
+  padding: 0.25rem 0.9rem;
+  border: 0;
+  border-radius: 0;
+  background: rgba(0, 0, 0, 0.5);
+  color: #ddd;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.picker select {
+  min-width: 12rem;
+  font-family: 'Source Code Pro', ui-monospace, monospace;
+  font-size: 1rem;
+}
+
+.picker select option {
+  background: #222;
+}
+
+.btn:hover,
+.picker select:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+.btn[data-copied] {
+  background: #3f7c3f;
+  color: #fff;
+}
+
+/* ==== Grid page ==== */
+
+.intro {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 4rem) 1rem 2rem;
+}
+
+.intro h1 {
+  font-size: clamp(2rem, 5vw, 2.75rem);
+}
+
+.intro p {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0 clamp(0.75rem, 2vw, 1.25rem) 2rem;
+  list-style: none;
+}
+
+.tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 300px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2), 0 5px 25px rgba(0, 0, 0, 0.4);
+  color: rgba(0, 0, 0, 0.6);
+  /* Skip painting the blended gradients of tiles that are off screen. */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 300px;
+}
+
+.tile--dark {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* Inset hover shadow on a pseudo-element: animating opacity is cheap, animating box-shadow is not. */
+.tile::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.4), inset 0 1px 4px rgba(0, 0, 0, 0.7);
+  opacity: 0;
+  transition: opacity 0.25s;
+  pointer-events: none;
+}
+
+.tile:hover::after,
+.tile:focus-within::after {
+  opacity: 1;
+}
+
+.tile__number {
+  font-size: 2.25rem;
+  line-height: 1;
+}
+
+.tile__link,
+.tile__link:hover {
+  padding: 0.4rem 0.75rem;
+  color: inherit;
+  font-family: 'Source Code Pro', ui-monospace, monospace;
+  font-size: 1.25rem;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.tile__link::after {
+  content: ' »';
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.tile__link:hover,
+.tile__link:focus-visible {
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+}
+
+.tile__link:hover::after,
+.tile__link:focus-visible::after {
+  opacity: 1;
+}
+
+.tile .btn {
+  position: absolute;
+  bottom: 1.25rem;
+  font-size: 0.95rem;
+  transform: translateY(4rem);
+  transition: transform 0.2s, background-color 0.15s;
+}
+
+.tile:hover .btn,
+.tile:focus-within .btn {
+  transform: none;
+}
+
+@media (hover: none) {
+  .tile .btn {
+    transform: none;
+  }
+}
+
+.footer {
+  padding: 1.25rem;
+  background: rgba(0, 0, 0, 0.8);
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.footer p {
+  margin: 0;
+}
+
+/* ==== Motion ==== */
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+.fade-in {
+  animation: fade-in 0.6s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
